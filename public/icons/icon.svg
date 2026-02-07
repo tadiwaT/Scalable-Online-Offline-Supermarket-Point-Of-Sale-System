@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="64" fill="#16a34a"/>
+  <g fill="white">
+    <!-- Shopping cart icon -->
+    <path d="M160 400c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm0 0"/>
+    <path d="M352 400c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm0 0"/>
+    <path d="M96 80h48l12.8 64H416c8.8 0 16 7.2 16 16 0 2.4-.5 4.8-1.6 7l-56 112c-4.5 9-13.7 15-24 15H192l-16 29.3c-2.5 4.6-1.6 10.3 2.2 14 2.8 2.7 6.6 4.3 10.6 4.3H384v32H176c-17.7 0-32-14.3-32-32 0-5.9 1.6-11.7 4.6-16.7L176 288l-48-240H96V80z"/>
+    <!-- D letter -->
+    <text x="256" y="260" font-family="Arial, sans-serif" font-size="180" font-weight="bold" text-anchor="middle" fill="white">D</text>
+  </g>
+</svg>
